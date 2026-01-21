@@ -5,6 +5,7 @@ import './upcomming.scss'
 
 const ComedyDetail = () => {
     const {id}=useParams();
+    const apikey=import.meta.env.VITE_API_KEY;
     const [isloading, setIsloading]=useState(true);
     const [m, setM]=useState(null);
     useEffect(()=>{
