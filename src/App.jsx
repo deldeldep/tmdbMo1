@@ -9,7 +9,7 @@ import Comedy from './pages/Comedy';
 import ComedyDetail from './pages/ComedyDetail';
 import Upcomming from './pages/Upcomming';
 import RecommendDetail from './pages/RecommendDetail';
-import DramaDetail from './pages/dramaDetail';
+import DramaDetail from './pages/DramaDetail';
 import Action from './pages/Action';
 import ActionDetail from './pages/ActionDetail';
 import Romance from './pages/Romance';
